@@ -1,3 +1,0 @@
-PROGRAM p
-
-        END PROGRAM        
