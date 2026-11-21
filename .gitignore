@@ -2,10 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+export.csv
 # C extensions
 *.so
-
+figures/
 # Distribution / packaging
 .Python
 build/
