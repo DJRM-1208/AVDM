@@ -1,1 +1,24 @@
 # AVDM
+
+This repository contains the plots used for the 2026 course "Analysis and Visualisation of Massive Data" of the MsC programme in Complex Systems and Biophysics of Universitat de Barcelona. 
+
+
+## Requirements
+Conda (Anaconda or Miniconda)
+
+## Setup 
+First toreate the enviroment:
+```bash
+conda env create -f environment.yml
+conda activate avdm
+```
+
+## Run
+```bash
+jupyter lab 
+```
+And then open any of the files in the notebooks folder to generate the plots, which are in the figures folder.
+
+## Data
+Data are already included in the repository. Original source:
+[Accidents de trànsit amb morts o ferits greus a Catalunya](https://analisi.transparenciacatalunya.cat/Transport/Accidents-de-tr-nsit-amb-morts-o-ferits-greus-a-Ca/rmgc-ncpb/about_data)
