@@ -29,3 +29,7 @@ And then open any of the files in the notebooks folder to generate the plots, wh
 ## Data
 Data are already included in the repository. Original source:
 [Accidents de trànsit amb morts o ferits greus a Catalunya](https://analisi.transparenciacatalunya.cat/Transport/Accidents-de-tr-nsit-amb-morts-o-ferits-greus-a-Ca/rmgc-ncpb/about_data)
+
+## AI usage note
+-AI tools like Claude and ChatGPT were used to edit and improve some of the figures in the notebooks and to help create some of the code. 
+-The research ideas and concepts of the figures were our own creation
