@@ -2,6 +2,12 @@
 
 This repository contains the plots used for the 2026 course "Analysis and Visualisation of Massive Data" of the MsC programme in Complex Systems and Biophysics of Universitat de Barcelona. 
 
+The subject studied was the dataset of serious car accidents in Catalunya from 2010 to 2023, titled ''Accidents de trànsit amb morts o ferits greus a Catalunya''.
+
+**Students**:    
+Frank Ioannis Papadakis Wood   
+Daniel-José Romero Meraner   
+Raúl Rafael Ramirez Nethersole    
 
 ## Requirements
 Conda (Anaconda or Miniconda)
