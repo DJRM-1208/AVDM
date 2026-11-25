@@ -7,13 +7,14 @@ This repository contains the plots used for the 2026 course "Analysis and Visual
 Conda (Anaconda or Miniconda)
 
 ## Setup 
-First toreate the enviroment:
+First create the enviroment:
 ```bash
 conda env create -f environment.yml
 conda activate avdm
 ```
 
 ## Run
+To run the notebooks that generate the plot:
 ```bash
 jupyter lab 
 ```

@@ -7,3 +7,4 @@ dependencies:
   - matplotlib=3.11.2
   - ipykernel
   - numpy=2.5.5
+  - geopandas>=1.2
