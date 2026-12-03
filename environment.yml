@@ -8,3 +8,4 @@ dependencies:
   - ipykernel
   - numpy=2.5.5
   - geopandas>=1.2
+  - pathlib=1.0.3
